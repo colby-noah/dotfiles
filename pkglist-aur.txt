@@ -1,0 +1,17 @@
+apps2samsung-bin
+bitwarden-bin
+claude-code
+gephi
+gtk2
+ms-sys
+neofetch
+nitrogen
+postman-bin
+python-dash
+python-rasterio
+scylla-bin
+st
+udunits
+yay
+yay-debug
+zoom

@@ -212,5 +212,6 @@ bar {
 #exec --no-startup-id dunst
 exec --no-startup-id dbus-update-activation-environment --all
 exec --no-startup-id /usr/bin/gnome-keyring-daemon --start --components=secrets
+exec --no-startup-id bitwarden
 
 include ~/.config/i3/theme.conf

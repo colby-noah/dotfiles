@@ -1,0 +1,4 @@
+.zshrc.local
+*.pacnew
+*.bak
+.DS_Store

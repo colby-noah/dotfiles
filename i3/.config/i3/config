@@ -13,7 +13,7 @@ set $mod Mod4
 
 # Font for window titles. Will also be used by the bar unless a different font
 # is used in the bar {} block below.
-font pango: Source Code Pro Regular 11
+#font pango: Source Code Pro Regular 11
 #default_border none
 
 # This font is widely installed, provides lots of unicode glyphs, right-to-left
@@ -196,12 +196,21 @@ bindsym $mod+Shift+Return exec --no-startup-id $HOME/.local/bin/i3-term-cwd.sh
 # finds out, if available)
 bar {
     status_command ~/.config/i3/mic-status.sh
-	font pango: Source Code Pro Regular 11
+    font pango:BlexMono Nerd Font Medium 12
+    colors {
+        background #16161e
+        statusline #c0caf5
+        separator  #414868
+        #                  border  bg      text
+        focused_workspace  #7aa2f7 #7aa2f7 #1a1b26
+        active_workspace   #292e42 #292e42 #c0caf5
+        inactive_workspace #16161e #16161e #565f89
+        urgent_workspace   #f7768e #f7768e #1a1b26
+    }
 }
 
-hide_edge_borders both
-
 #exec --no-startup-id dunst
-
 exec --no-startup-id dbus-update-activation-environment --all
 exec --no-startup-id /usr/bin/gnome-keyring-daemon --start --components=secrets
+
+include ~/.config/i3/theme.conf

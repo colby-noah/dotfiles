@@ -1,0 +1,56 @@
+# ~/.config/dunst/dunstrc — Tokyo Night notifications
+
+[global]
+    # ---- Position and size ----
+    origin = top-right
+    offset = (14, 14)
+    width = (250, 380)
+    height = (0, 200)
+    gap_size = 8
+    notification_limit = 5
+
+    # ---- Look ----
+    font = BlexMono Nerd Font Medium 11
+    corner_radius = 8
+    frame_width = 2
+    padding = 12
+    horizontal_padding = 14
+    separator_color = frame
+    progress_bar_frame_width = 0
+    progress_bar_corner_radius = 4
+    highlight = "#7aa2f7"
+
+    # ---- Text ----
+    markup = full
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    ellipsize = end
+    word_wrap = yes
+
+    # ---- Icons ----
+    icon_position = left
+    min_icon_size = 32
+    max_icon_size = 48
+
+    # ---- Behavior ----
+    show_age_threshold = 60
+    mouse_left_click = do_action, close_current
+    mouse_right_click = close_all
+
+[urgency_low]
+    background = "#1a1b26"
+    foreground = "#a9b1d6"
+    frame_color = "#292e42"
+    timeout = 5
+
+[urgency_normal]
+    background = "#1a1b26"
+    foreground = "#c0caf5"
+    frame_color = "#3d59a1"
+    timeout = 8
+
+[urgency_critical]
+    background = "#1a1b26"
+    foreground = "#c0caf5"
+    frame_color = "#f7768e"
+    timeout = 0

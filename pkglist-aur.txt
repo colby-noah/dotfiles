@@ -3,8 +3,8 @@ bitwarden-bin
 claude-code
 gephi
 gtk2
+i3lock-color
 ms-sys
-neofetch
 nitrogen
 postman-bin
 python-dash

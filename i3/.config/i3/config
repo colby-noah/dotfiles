@@ -209,6 +209,9 @@ bar {
     }
 }
 
+# Screenshot with print screen key
+bindsym Print exec --no-startup-id maim ~/Pictures/screenshot-$(date +%F-%H%M%S).png
+
 # Lock after 10 minutes
 exec --no-startup-id xset s 600
 # Lock manually with Super+Escape

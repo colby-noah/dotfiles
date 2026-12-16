@@ -7,6 +7,7 @@ bind
 bluez
 bluez-utils
 brightnessctl
+btop
 chromium
 ctags
 discord
